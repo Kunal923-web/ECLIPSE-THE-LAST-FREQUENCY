@@ -1,0 +1,6 @@
+{
+  "name": "ECLIPSE: The Last Frequency",
+  "description": "Open-world 3D sci-fi mystery action-adventure set in Vantara City, 2049. Investigate the MNEMOS memory failure, explore seven districts, drive vehicles, and uncover your forgotten iterations.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
